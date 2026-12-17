@@ -1,0 +1,12 @@
+[
+  {"title":"Markette neler var?", "duration":3, "items":[
+    {"icon":"ekmek","label":"Ekmek","at":0.2},
+    {"icon":"sut","label":"Süt","at":1.1},
+    {"icon":"domates","label":"Domates","at":2.0}
+  ]},
+  {"title":"Ailenin harcamaları", "duration":3, "items":[
+    {"icon":"ev","label":"Kira","at":0.2},
+    {"icon":"ampul","label":"Elektrik","at":1.1},
+    {"icon":"otobus","label":"Ulaşım","at":2.0}
+  ]}
+]

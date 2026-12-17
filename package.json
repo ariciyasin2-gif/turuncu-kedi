@@ -1,0 +1,16 @@
+{
+  "name": "turuncu-kedi",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {"node": ">=22"},
+  "scripts": {
+    "test": "node --test",
+    "demo": "node render.mjs",
+    "preview": "node render.mjs --preview"
+  },
+  "dependencies": {
+    "sharp": "0.34.5",
+    "@ffmpeg-installer/ffmpeg": "1.1.0"
+  }
+}
